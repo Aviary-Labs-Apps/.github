@@ -39,6 +39,12 @@ A native desktop Android screen-mirroring app built in Rust with Material Design
 
 Created as a modern replacement for largely unmaintained tools like Vysor, Magpie pairs an intuitive GUI with native performance, with no companion phone app needed. It is being built first for day-to-day Android development work, where fast and dependable mirroring matters.
 
+### Albatross
+
+A native Windows and Linux app built in Rust and targeting laptops with high refresh rate displays.
+
+Created as a utility to automatically adjust refresh rate based on whether or not the charger is plugged in to help extend battery life without requiring the user to remember to change the refresh rate manually every time. User configurable refresh rate settings and battery thresholds are also planned.
+
 ## Principles
 
 - **Start from real friction.** Build only when existing options are distracting, overly gated, bloated, or abandoned.
