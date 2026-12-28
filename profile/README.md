@@ -1,8 +1,13 @@
-# Aviary Labs
-
-Small, focused software built to fix everyday frustrations with existing tools.
-
-Aviary Labs is a personal collection of apps born out of running into the same annoyances over and over: distracting overlays, simple utilities locked behind accounts or ads, and once-useful tools left unmaintained. Each project starts with a specific pain point and tries to solve it with minimal friction, sensible defaults, and interfaces that stay out of the way.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="">
+    <source media="(prefers-color-scheme: light)" srcset="">
+    <img alt="Aviary Labs logo" src="" width="160">
+  </picture>
+  <h1>Aviary Labs</h1>
+  <p>Small, focused software built to fix everyday frustrations with existing tools.</p>
+  <p>Aviary Labs is a personal collection of apps born out of running into the same annoyances over and over: distracting overlays, simple utilities locked behind accounts or ads, and once-useful tools left unmaintained. Each project starts with a specific pain point and tries to solve it with minimal friction, sensible defaults, and interfaces that stay out of the way.</p>
+</div>
 
 ## Projects
 
