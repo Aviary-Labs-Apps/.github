@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="">
-    <source media="(prefers-color-scheme: light)" srcset="">
-    <img alt="Aviary Labs logo" src="" width="160">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aviary-labs-logo.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/aviary-labs-logo.png">
+    <img alt="Aviary Labs logo" src="assets/aviary-labs-logo.png" width="160">
   </picture>
   <h1>Aviary Labs</h1>
   <p>Small, focused software built to fix everyday frustrations with existing tools.</p>
