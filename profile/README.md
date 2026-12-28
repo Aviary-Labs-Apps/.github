@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | **Kestrel** | Windows 11 | Active | Minimal, customizable gaming FPS and metrics overlay |
 | **Tandem Round Robin** | Web / PWA | Active | Account-free pickleball round-robin matchmaking |
+| **Albatross** | Desktop | Active | Native desktop app targeting high refresh rate laptops that changes the refresh rate automatically based on charging status |
 | **Magpie** | Desktop | In Development | Native Android screen mirroring for developers and power users |
-| **Albatross** | Desktop | Planning | Native desktop app targeting high refresh rate laptops that changes the refresh rate automatically based on charging status |
 
 ### Kestrel
 
