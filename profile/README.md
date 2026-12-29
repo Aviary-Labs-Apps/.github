@@ -63,4 +63,4 @@ Aviary Labs is maintained by an Android software engineer working solo on side p
 
 ## Why "Aviary"?
 
-Every project here carries a bird theme: Kestrel, Magpie, and Tandem Round Robin. My wife loves birds, and naming the umbrella Aviary felt like a fitting way to bring that into the software I build.
+Every project here carries a bird theme: Kestrel, Magpie, Albatross, and Tandem Round Robin. My wife loves birds, and naming the umbrella Aviary felt like a fitting way to bring that into the software I build.
